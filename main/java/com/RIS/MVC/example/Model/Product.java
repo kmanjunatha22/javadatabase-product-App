@@ -40,7 +40,7 @@ public class Product {
         this.price = price;
     }
 
-    public int getprodId() {
+    public int getProdId() {
         return prodId;
     }
 }
